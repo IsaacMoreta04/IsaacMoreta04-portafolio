@@ -1,0 +1,64 @@
+.footer {
+  background-color: white;
+  padding: 1rem;
+}
+
+.footer__content {
+  border: 1px solid red;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.footer__title {
+  color: #0e7c7b;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+  align-self: flex-start; /* Alineado a la izquierda en móvil como "Acerca de mi" */
+}
+
+.footer__contact,
+.footer__email {
+  color: black;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 0.8rem 2.2rem;
+  border-radius: 50px;
+  margin-top: 0.5rem;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn__light {
+  background-color: #0e7c7b;
+  color: white;
+  border: 3px solid #6ab5b4;
+}
+
+.btn__light:hover {
+  background-color: #095c5b;
+  transform: translateY(-2px);
+}
+
+/* Estilo en pantallas grandes (>= 768px) igual a la última columna */
+@media (min-width: 768px) {
+  .footer__title {
+    align-self: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    font-size: 2.3rem;
+  }
+}
